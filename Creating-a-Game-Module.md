@@ -1,1 +1,0 @@
-If you have an idea for a game module you want to create for Cadence this guide should help you package it for others to use.
